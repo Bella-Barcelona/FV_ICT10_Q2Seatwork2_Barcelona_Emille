@@ -26,4 +26,5 @@ def GET_GRADES(e):
 
     display(f"Name: {F_Name}, {L_Name}", target = "student_info")
     display(Summary, target="summary")
-    display(f"Your final average is: {F_AVG}", target="f_ave") #displaying all the info
+
+    display(f"Your final average is: {F_AVG:.2f}", target="f_ave") #displaying all the info
